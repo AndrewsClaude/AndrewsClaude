@@ -1,15 +1,15 @@
 <div align="center">
 
-### Hi, I'm Egor 👋
+### Hi, I'm Egor
 
-**Vibe coder and freelance developer**
+**Vibe coder · developer · ML engineer**
 
-Saint Petersburg, Russia · open for work · learning machine learning
+Saint Petersburg, Russia · open for work
 
 </div>
 
 <p align="center">
-  <img src="assets/hero-en.svg" alt="Vibe coder, freelance developer, learning machine learning" width="760">
+  <img src="assets/hero-en.svg" alt="Vibe coder, junior developer, ML engineer" width="760">
 </p>
 
 <p align="center">
@@ -119,8 +119,6 @@ The idea is simple: the AI makes the draft, I answer for the result.
 <summary><b>About the portfolio and contacts</b></summary>
 
 **Everything above is a learning portfolio.** The companies and brands are fictional. These are my own projects, built to show how I think and what I can do — not paid client work.
-
-I am learning machine learning and writing about development on [Instagram](https://www.instagram.com/vprosesse.log/).
 
 **Contact:**
 

@@ -1,13 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="92" viewBox="0 0 760 92" role="img" aria-label="Вайб-кодер, фрилансер, учу ML">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="96" viewBox="0 0 760 96" role="img" aria-label="Вайб-кодер, начинающий разработчик, ML engineer">
 <style>
-.t{font-family:Verdana,Geneva,sans-serif;font-size:26px;font-weight:bold;fill:#0969da;opacity:0;animation:cyc 12s infinite}
 .b{font-family:Verdana,Geneva,sans-serif;font-size:15px;fill:#57606a}
-.t1{animation-delay:0s}.t2{animation-delay:4s}.t3{animation-delay:8s}
-@keyframes cyc{0%{opacity:0}6%{opacity:1}28%{opacity:1}34%{opacity:0}100%{opacity:0}}
+.t{font-family:Consolas,Menlo,monospace;font-size:26px;font-weight:bold;fill:#0969da}
 @media (prefers-color-scheme: dark){.t{fill:#58a6ff}.b{fill:#8b949e}}
 </style>
-<text class="b" x="6" y="22">Привет, я Егор — делаю сайты и приложения с помощью ИИ</text>
-<text class="t t1" x="6" y="64">вайб-кодер</text>
-<text class="t t2" x="6" y="64">фрилансер-разработчик</text>
-<text class="t t3" x="6" y="64">учу машинное обучение</text>
+<defs>
+<clipPath id="c1"><rect x="0" y="34" width="0" height="52"><animate attributeName="width" dur="12s" repeatCount="indefinite" keyTimes="0;0.005;0.05;0.28;0.32;1" values="0;0;760;760;0;0"/></rect></clipPath>
+<clipPath id="c2"><rect x="0" y="34" width="0" height="52"><animate attributeName="width" dur="12s" repeatCount="indefinite" keyTimes="0;0.338;0.375;0.61;0.65;1" values="0;0;760;760;0;0"/></rect></clipPath>
+<clipPath id="c3"><rect x="0" y="34" width="0" height="52"><animate attributeName="width" dur="12s" repeatCount="indefinite" keyTimes="0;0.672;0.708;0.945;0.985;1" values="0;0;760;760;0;0"/></rect></clipPath>
+</defs>
+<text class="b" x="380" y="26" text-anchor="middle">Привет, я Егор — делаю сайты и приложения с помощью ИИ</text>
+<text class="t" x="380" y="68" text-anchor="middle" clip-path="url(#c1)">вайб-кодер</text>
+<text class="t" x="380" y="68" text-anchor="middle" clip-path="url(#c2)">начинающий разработчик</text>
+<text class="t" x="380" y="68" text-anchor="middle" clip-path="url(#c3)">ML engineer</text>
 </svg>
