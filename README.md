@@ -15,7 +15,6 @@
 <p align="center">
   <a href="https://t.me/SokolovES2007">Telegram</a> &nbsp;·&nbsp;
   <a href="https://www.instagram.com/vprosesse.log/">Instagram</a> &nbsp;·&nbsp;
-  <a href="https://vk.ru/club242372241">ВКонтакте</a> &nbsp;·&nbsp;
   <a href="mailto:sokol272007@gmail.com">почта</a>
 </p>
 
@@ -26,7 +25,7 @@
 - **Сайты и лендинги** — от одностраничника до каталога с формами и анимацией
 - **Веб-приложения** — CRM, калькуляторы, трекеры задач с базой данных и авторизацией
 - **Автоматизация** — скрипты, формы в таблицы, интеграции, локальные инструменты
-- **Контент** — генерация видео, рендер, монтаж, озвучка
+- **ИИ-боты** — консультанты в мессенджерах, которые отвечают по базе знаний и записывают на услугу
 
 Делаю от идеи до запуска: проектирую, пишу код, довожу до рабочего вида и выкладываю в интернет. Работаю в паре с ИИ-агентами, поэтому скорость как у небольшой студии, а цена — как у одного разработчика.
 
@@ -42,6 +41,14 @@
 
 ## Проекты
 
+### 🤖 INKORA — ИИ-консультант для тату-студии
+
+Бот в сообществе ВКонтакте: отвечает по базе знаний студии, называет свободные окна с учётом длительности сеанса и графика, записывает после явного согласия клиента, ведёт заявки в SQLite и Google Таблицах, уведомляет администратора. 517 автотестов, демо-страница диалога без ключей.
+
+`Python` `VK API` `SQLite` `LLM` `Google Sheets`
+
+[Код](https://github.com/AndrewsClaude/inkora-vk-assistant) · [Демо-сообщество](https://vk.ru/club242372241)
+
 ### 🗂 Personal Tasker Plus — трекер задач и планер
 
 Цели, планы, задачи и напоминания в одном месте. Два языка, установка на телефон, push-уведомления, синхронизация между устройствами.
@@ -52,33 +59,19 @@
 
 ### 🔧 ServiceDesk CRM — CRM для сервисного центра
 
-Заявки на ремонт, склад, оплаты, документы и аналитика. Три роли, печать квитанций и актов, 193 автотеста, запуск одной командой в Docker.
+Заявки на ремонт, склад, оплаты, документы и аналитика. Три роли, печать квитанций и актов, запуск одной командой в Docker.
 
-`Python` `FastAPI` `PostgreSQL` `React` `Docker Compose` `pytest`
+`Python` `FastAPI` `PostgreSQL` `React` `Docker Compose`
 
 [Код](https://github.com/AndrewsClaude/service-desk-crm-demo)
 
-### 🤖 INKORA — ИИ-консультант для тату-студии
-
-Бот в тестовом сообществе ВКонтакте: отвечает по базе знаний студии, проверяет расписание и свободное время, сам записывает на сеанс после явного согласия клиента.
-
-`Python` `VK API` `SQLite` `LLM` `Google Sheets`
-
-[Сообщество](https://vk.ru/club242372241)
-
-### 🧱 Калькулятор строительства дома
-
-Материалы и смета по книге Excel: стены, фундамент, кровля, итог. Работает как программа для Windows и как веб-версия.
-
-`Electron` `JavaScript` `Excel`
-
 ### 🥤 WAVLEAF — сайт бренда напитков
 
-<a href="https://portfolio-site-wordpress.tuqo.app"><img src="https://raw.githubusercontent.com/AndrewsClaude/wavleaf-drinks-site/main/og-image.jpg" alt="WAVLEAF" width="500"></a>
+<a href="https://portfolio-site-wordpress.tuqo.app"><img src="https://raw.githubusercontent.com/AndrewsClaude/wavleaf-drinks-site/main/assets/og-image.jpg" alt="WAVLEAF" width="500"></a>
 
-Многостраничный сайт вымышленного британского бренда: главная, история, каталог вкусов, карта магазинов, форма заявок, разметка для поисковиков.
+Многостраничный сайт вымышленного британского бренда: главная, история, каталог вкусов, карта магазинов, форма заявок в Google Таблицы, разметка для поисковиков.
 
-`HTML` `CSS` `JavaScript` `SEO`
+`HTML` `CSS` `JavaScript`
 
 [Сайт](https://portfolio-site-wordpress.tuqo.app) · [Код](https://github.com/AndrewsClaude/wavleaf-drinks-site)
 
@@ -101,6 +94,12 @@
 `HTML` `CSS` `React` `TypeScript` `Vite`
 
 [Сайт](https://portfolio-sait-master-1.tuqo.app) · [Код](https://github.com/AndrewsClaude/pc-build-master-site)
+
+### 🧱 Калькулятор строительства дома
+
+Материалы и смета по книге Excel: стены, фундамент, кровля, итог. Работает как программа для Windows и как веб-версия.
+
+`Electron` `JavaScript` `Excel`
 
 ---
 
