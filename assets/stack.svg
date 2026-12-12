@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="454" height="100" viewBox="0 0 454 100" role="img" aria-label="Стек">
+<g font-family="Verdana,Geneva,sans-serif" font-size="12" fill="#ffffff">
+<rect x="0" y="0" width="55" height="28" rx="6" fill="#e34f26"/><text x="10" y="18">HTML5</text>
+<rect x="63" y="0" width="41" height="28" rx="6" fill="#1572b6"/><text x="73" y="18">CSS</text>
+<rect x="112" y="0" width="90" height="28" rx="6" fill="#f7df1e"/><text x="122" y="18" fill="#111111">JavaScript</text>
+<rect x="210" y="0" width="90" height="28" rx="6" fill="#3178c6"/><text x="220" y="18">TypeScript</text>
+<rect x="308" y="0" width="55" height="28" rx="6" fill="#20232a"/><text x="318" y="18">React</text>
+<rect x="371" y="0" width="62" height="28" rx="6" fill="#3776ab"/><text x="381" y="18">Python</text>
+<rect x="0" y="36" width="69" height="28" rx="6" fill="#009688"/><text x="10" y="54">FastAPI</text>
+<rect x="77" y="36" width="90" height="28" rx="6" fill="#4169e1"/><text x="87" y="54">PostgreSQL</text>
+<rect x="175" y="36" width="62" height="28" rx="6" fill="#003b57"/><text x="185" y="54">SQLite</text>
+<rect x="245" y="36" width="62" height="28" rx="6" fill="#2496ed"/><text x="255" y="54">Docker</text>
+<rect x="315" y="36" width="90" height="28" rx="6" fill="#f38020"/><text x="325" y="54">Cloudflare</text>
+<rect x="413" y="36" width="41" height="28" rx="6" fill="#f05032"/><text x="423" y="54">Git</text>
+<rect x="0" y="72" width="76" height="28" rx="6" fill="#47848f"/><text x="10" y="90">Electron</text>
+<rect x="84" y="72" width="62" height="28" rx="6" fill="#0077ff"/><text x="94" y="90">VK API</text>
+</g>
+</svg>

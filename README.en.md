@@ -1,11 +1,23 @@
+<div align="center">
+
 ### Hi, I'm Egor 👋
 
-**Freelance developer: websites, web apps and AI-powered automation.**
+**Vibe coder and freelance developer**
+
 Saint Petersburg, Russia · open for work · learning machine learning
 
-I build websites and apps from idea to launch: plan it, write the code, polish it and put it online. I work side by side with AI agents, so the speed is close to a small studio while the price stays at one developer.
+</div>
 
-> **Everything below is a learning portfolio.** The companies and brands are fictional. These are my own projects, built to show how I think and what I can do — not paid client work.
+<p align="center">
+  <img src="assets/hero-en.svg" alt="Vibe coder, freelance developer, learning machine learning" width="760">
+</p>
+
+<p align="center">
+  <a href="https://t.me/SokolovES2007">Telegram</a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/vprosesse.log/">Instagram</a> &nbsp;·&nbsp;
+  <a href="https://vk.ru/club242372241">VK</a> &nbsp;·&nbsp;
+  <a href="mailto:sokol272007@gmail.com">email</a>
+</p>
 
 ---
 
@@ -16,53 +28,79 @@ I build websites and apps from idea to launch: plan it, write the code, polish i
 - **Automation** — scripts, forms into spreadsheets, integrations, local tools
 - **Content** — video generation, rendering, editing and voice-over
 
----
-
-## Projects
-
-### 🗂 Personal Tasker Plus — task tracker and planner
-A web app for goals, plans, tasks and reminders in one place. Two languages (RU/EN), installs on a phone, push notifications, sync across devices. A Windows version is next.
-`React 19` `TypeScript` `Hono` `Cloudflare Workers` `Cloudflare D1` `PWA`
-[Code](https://github.com/AndrewsClaude/personal-tasker-plus) · [Live](https://personal-tasker-5len3y.freebuff.site)
-
-### 🔧 ServiceDesk CRM — repair shop CRM
-Repair orders, spare parts stock, payments, documents and reports. Three roles, five business processes, printable receipts and work orders, 193 automated tests, one-command Docker start.
-`Python` `FastAPI` `PostgreSQL` `React` `Docker Compose` `pytest`
-[Code](https://github.com/AndrewsClaude/service-desk-crm-demo)
-
-### 🤖 INKORA — AI assistant for a tattoo studio
-The studio is fictional — this is my test project. The bot runs in a test VK community: it answers clients from the studio knowledge base, clarifies their wishes, checks opening hours and books the appointment itself. A booking is created only after the client says yes in plain words, and the time is checked against the studio schedule.
-`Python` `VK API` `SQLite` `LLM`
-[Community](https://vk.ru/club242372241)
-
-### 🧱 House building calculator
-Material and cost estimates from an Excel workbook: walls, foundation, roof and the final quote. Works as a Windows program and as a web version in a browser.
-`Electron` `JavaScript` `Excel`
-
-### 🥤 WAVLEAF — drinks brand website
-A multi-page site for a fictional British drinks brand: home, story, flavour catalogue, stockist map, enquiry form. Light markup, fast loading, search-engine markup.
-`HTML` `CSS` `JavaScript` `SEO`
-[Site](https://portfolio-site-wordpress.tuqo.app)
-
-### ☕ Tihiy Zhar — coffee shop landing page
-A one-page coffee shop site: menu, atmosphere, gallery, pop-ups. Responsive from phone to wide screen, compressed photos.
-`HTML` `CSS` `JavaScript`
-[Site](https://portfolio-site-cofeinya-2.tuqo.app)
-
-### 💻 PC build specialist — portfolio site
-A site for a computer build and repair specialist: services, prices, sample work, contact form.
-`HTML` `CSS` `JavaScript`
-[Site](https://portfolio-sait-master-1.tuqo.app)
+I build projects from idea to launch: plan, code, polish and put them online. I work side by side with AI agents, so the speed is close to a small studio while the price stays at one developer.
 
 ---
 
 ## Stack
 
-**Daily:** HTML · CSS · JavaScript · TypeScript · React · Python
-**Backend and data:** FastAPI · PostgreSQL · SQLite · Docker
-**Cloud and hosting:** Cloudflare Workers · D1 · Pages · Netlify · Tuqo
-**Also:** Electron · Tauri · Git
-**AI tools:** voice-over (Kokoro), video (HyperFrames), agents in development
+<p align="center">
+  <img src="assets/stack.svg" alt="HTML5, CSS, JavaScript, TypeScript, React, Python, FastAPI, PostgreSQL, SQLite, Docker, Cloudflare, Git, Electron, VK API" width="454">
+</p>
+
+---
+
+## Projects
+
+### 🗂 Personal Tasker Plus — task tracker and planner
+
+Goals, plans, tasks and reminders in one place. Two languages, installs on a phone, push notifications, sync across devices.
+
+`React 19` `TypeScript` `Hono` `Cloudflare Workers` `D1` `PWA`
+
+[Code](https://github.com/AndrewsClaude/personal-tasker-plus) · [Live](https://personal-tasker-5len3y.freebuff.site)
+
+### 🔧 ServiceDesk CRM — repair shop CRM
+
+Repair orders, stock, payments, documents and reports. Three roles, printable receipts, 193 automated tests, one-command Docker start.
+
+`Python` `FastAPI` `PostgreSQL` `React` `Docker Compose` `pytest`
+
+[Code](https://github.com/AndrewsClaude/service-desk-crm-demo)
+
+### 🤖 INKORA — AI assistant for a tattoo studio
+
+A bot in a test VK community: answers from the studio knowledge base, checks the schedule and free slots, books the appointment after the client says yes in plain words.
+
+`Python` `VK API` `SQLite` `LLM` `Google Sheets`
+
+[Community](https://vk.ru/club242372241)
+
+### 🧱 House building calculator
+
+Materials and cost estimates from an Excel workbook: walls, foundation, roof and the final quote. Works as a Windows program and as a web version.
+
+`Electron` `JavaScript` `Excel`
+
+### 🥤 WAVLEAF — drinks brand website
+
+<a href="https://portfolio-site-wordpress.tuqo.app"><img src="https://raw.githubusercontent.com/AndrewsClaude/wavleaf-drinks-site/main/og-image.jpg" alt="WAVLEAF" width="500"></a>
+
+Multi-page site for a fictional British drinks brand: home, story, flavour catalogue, stockist map, enquiry form, search-engine markup.
+
+`HTML` `CSS` `JavaScript` `SEO`
+
+[Site](https://portfolio-site-wordpress.tuqo.app) · [Code](https://github.com/AndrewsClaude/wavleaf-drinks-site)
+
+### ☕ Tihiy Zhar — coffee shop landing page
+
+<a href="https://portfolio-site-cofeinya-2.tuqo.app"><img src="https://raw.githubusercontent.com/AndrewsClaude/tihiy-zhar-coffee-landing/main/public/og-image.jpg" alt="Tihiy Zhar" width="500"></a>
+
+A one-page coffee shop site: menu, atmosphere, catalogue, pop-ups. Responsive from phone to wide screen, compressed photos.
+
+`HTML` `CSS` `React` `TypeScript` `Vite`
+
+[Site](https://portfolio-site-cofeinya-2.tuqo.app) · [Code](https://github.com/AndrewsClaude/tihiy-zhar-coffee-landing)
+
+### 💻 PC build specialist — portfolio site
+
+<a href="https://portfolio-sait-master-1.tuqo.app"><img src="https://raw.githubusercontent.com/AndrewsClaude/pc-build-master-site/main/public/og-image.jpg" alt="PC build specialist" width="500"></a>
+
+A site for a computer build and repair specialist: services, prices, sample work, contact form.
+
+`HTML` `CSS` `React` `TypeScript` `Vite`
+
+[Site](https://portfolio-sait-master-1.tuqo.app) · [Code](https://github.com/AndrewsClaude/pc-build-master-site)
 
 ---
 
@@ -73,21 +111,24 @@ A site for a computer build and repair specialist: services, prices, sample work
 3. I refine it until it is right
 4. I hand over the project: code, instructions, help with launch
 
-The idea is simple: the AI makes the draft, I answer for the result. That is faster, and every line is checked.
+The idea is simple: the AI makes the draft, I answer for the result.
 
 ---
 
-## Now
+<details>
+<summary><b>About the portfolio and contacts</b></summary>
 
-- Learning machine learning
-- Writing about development, AI and my projects on Instagram: [@vprosesse.log](https://www.instagram.com/vprosesse.log/)
-- Open for work: websites, apps, automation
+**Everything above is a learning portfolio.** The companies and brands are fictional. These are my own projects, built to show how I think and what I can do — not paid client work.
 
----
+I am learning machine learning and writing about development on [Instagram](https://www.instagram.com/vprosesse.log/).
 
-## Contact
+**Contact:**
 
-- GitHub: [@AndrewsClaude](https://github.com/AndrewsClaude)
 - Telegram: [@SokolovES2007](https://t.me/SokolovES2007)
 - Instagram: [@vprosesse.log](https://www.instagram.com/vprosesse.log/)
+- VK: [INKORA test community](https://vk.ru/club242372241)
 - Email: [sokol272007@gmail.com](mailto:sokol272007@gmail.com) · [sokolovegor773@gmail.com](mailto:sokolovegor773@gmail.com)
+
+</details>
+
+<p align="center"><sub>Open for work: websites, apps, automation</sub></p>
